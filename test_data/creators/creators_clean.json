@@ -1,0 +1,122 @@
+[
+  {
+    "date": "2025-02-03",
+    "platform": "YouTube",
+    "views": 20000
+  },
+  {
+    "date": "2025-02-10",
+    "platform": "YouTube",
+    "views": 20500
+  },
+  {
+    "date": "2025-02-17",
+    "platform": "YouTube",
+    "views": 21000
+  },
+  {
+    "date": "2025-02-24",
+    "platform": "YouTube",
+    "views": 21600
+  },
+  {
+    "date": "2025-03-03",
+    "platform": "YouTube",
+    "views": 22300
+  },
+  {
+    "date": "2025-03-10",
+    "platform": "YouTube",
+    "views": 23000
+  },
+  {
+    "date": "2025-03-17",
+    "platform": "YouTube",
+    "views": 23800
+  },
+  {
+    "date": "2025-03-24",
+    "platform": "YouTube",
+    "views": 24500
+  },
+  {
+    "date": "2025-02-03",
+    "platform": "Instagram",
+    "views": 11000
+  },
+  {
+    "date": "2025-02-10",
+    "platform": "Instagram",
+    "views": 10800
+  },
+  {
+    "date": "2025-02-17",
+    "platform": "Instagram",
+    "views": 10600
+  },
+  {
+    "date": "2025-02-24",
+    "platform": "Instagram",
+    "views": 10400
+  },
+  {
+    "date": "2025-03-03",
+    "platform": "Instagram",
+    "views": 10200
+  },
+  {
+    "date": "2025-03-10",
+    "platform": "Instagram",
+    "views": 10000
+  },
+  {
+    "date": "2025-03-17",
+    "platform": "Instagram",
+    "views": 9800
+  },
+  {
+    "date": "2025-03-24",
+    "platform": "Instagram",
+    "views": 9600
+  },
+  {
+    "date": "2025-02-03",
+    "platform": "TikTok",
+    "views": 7000
+  },
+  {
+    "date": "2025-02-10",
+    "platform": "TikTok",
+    "views": 7300
+  },
+  {
+    "date": "2025-02-17",
+    "platform": "TikTok",
+    "views": 7600
+  },
+  {
+    "date": "2025-02-24",
+    "platform": "TikTok",
+    "views": 26000
+  },
+  {
+    "date": "2025-03-03",
+    "platform": "TikTok",
+    "views": 8100
+  },
+  {
+    "date": "2025-03-10",
+    "platform": "TikTok",
+    "views": 8400
+  },
+  {
+    "date": "2025-03-17",
+    "platform": "TikTok",
+    "views": 8700
+  },
+  {
+    "date": "2025-03-24",
+    "platform": "TikTok",
+    "views": 9000
+  }
+]

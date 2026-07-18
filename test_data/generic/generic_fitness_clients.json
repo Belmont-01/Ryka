@@ -1,0 +1,44 @@
+{
+  "data": [
+    {
+      "date": "2024-01-01",
+      "client": "Client A",
+      "avg_weekly_steps": 42000
+    },
+    {
+      "date": "2024-01-08",
+      "client": "Client A",
+      "avg_weekly_steps": 45000
+    },
+    {
+      "date": "2024-01-15",
+      "client": "Client A",
+      "avg_weekly_steps": 47500
+    },
+    {
+      "date": "2024-01-22",
+      "client": "Client A",
+      "avg_weekly_steps": 49000
+    },
+    {
+      "date": "2024-01-01",
+      "client": "Client B",
+      "avg_weekly_steps": 30000
+    },
+    {
+      "date": "2024-01-08",
+      "client": "Client B",
+      "avg_weekly_steps": 29500
+    },
+    {
+      "date": "2024-01-15",
+      "client": "Client B",
+      "avg_weekly_steps": 28000
+    },
+    {
+      "date": "2024-01-22",
+      "client": "Client B",
+      "avg_weekly_steps": 27500
+    }
+  ]
+}

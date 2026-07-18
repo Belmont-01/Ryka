@@ -1,0 +1,182 @@
+[
+  {
+    "date": "2024-05-05",
+    "store": "Northgate",
+    "revenue": 5200
+  },
+  {
+    "date": "2024-05-12",
+    "store": "Northgate",
+    "revenue": 5280
+  },
+  {
+    "date": "2024-05-19",
+    "store": "Northgate",
+    "revenue": 5350
+  },
+  {
+    "date": "2024-05-26",
+    "store": "Northgate",
+    "revenue": 5410
+  },
+  {
+    "date": "2024-06-02",
+    "store": "Northgate",
+    "revenue": 5480
+  },
+  {
+    "date": "2024-06-09",
+    "store": "Northgate",
+    "revenue": 5550
+  },
+  {
+    "date": "2024-06-16",
+    "store": "Northgate",
+    "revenue": 5600
+  },
+  {
+    "date": "2024-06-23",
+    "store": "Northgate",
+    "revenue": 5670
+  },
+  {
+    "date": "2024-06-30",
+    "store": "Northgate",
+    "revenue": 5740
+  },
+  {
+    "date": "2024-07-07",
+    "store": "Northgate",
+    "revenue": 5800
+  },
+  {
+    "date": "2024-07-14",
+    "store": "Northgate",
+    "revenue": 5860
+  },
+  {
+    "date": "2024-07-21",
+    "store": "Northgate",
+    "revenue": 5930
+  },
+  {
+    "date": "2024-05-05",
+    "store": "Riverside",
+    "revenue": 4100
+  },
+  {
+    "date": "2024-05-12",
+    "store": "Riverside",
+    "revenue": 4050
+  },
+  {
+    "date": "2024-05-19",
+    "store": "Riverside",
+    "revenue": 4000
+  },
+  {
+    "date": "2024-05-26",
+    "store": "Riverside",
+    "revenue": 3960
+  },
+  {
+    "date": "2024-06-02",
+    "store": "Riverside",
+    "revenue": 3900
+  },
+  {
+    "date": "2024-06-09",
+    "store": "Riverside",
+    "revenue": 3850
+  },
+  {
+    "date": "2024-06-16",
+    "store": "Riverside",
+    "revenue": 3800
+  },
+  {
+    "date": "2024-06-23",
+    "store": "Riverside",
+    "revenue": 3760
+  },
+  {
+    "date": "2024-06-30",
+    "store": "Riverside",
+    "revenue": 3700
+  },
+  {
+    "date": "2024-07-07",
+    "store": "Riverside",
+    "revenue": 3650
+  },
+  {
+    "date": "2024-07-14",
+    "store": "Riverside",
+    "revenue": 3600
+  },
+  {
+    "date": "2024-07-21",
+    "store": "Riverside",
+    "revenue": 3550
+  },
+  {
+    "date": "2024-05-05",
+    "store": "Eastside",
+    "revenue": 2800
+  },
+  {
+    "date": "2024-05-12",
+    "store": "Eastside",
+    "revenue": 2850
+  },
+  {
+    "date": "2024-05-19",
+    "store": "Eastside",
+    "revenue": 2900
+  },
+  {
+    "date": "2024-05-26",
+    "store": "Eastside",
+    "revenue": 2950
+  },
+  {
+    "date": "2024-06-02",
+    "store": "Eastside",
+    "revenue": 3000
+  },
+  {
+    "date": "2024-06-09",
+    "store": "Eastside",
+    "revenue": 3050
+  },
+  {
+    "date": "2024-06-16",
+    "store": "Eastside",
+    "revenue": 9800
+  },
+  {
+    "date": "2024-06-23",
+    "store": "Eastside",
+    "revenue": 3150
+  },
+  {
+    "date": "2024-06-30",
+    "store": "Eastside",
+    "revenue": 3200
+  },
+  {
+    "date": "2024-07-07",
+    "store": "Eastside",
+    "revenue": 3250
+  },
+  {
+    "date": "2024-07-14",
+    "store": "Eastside",
+    "revenue": 3300
+  },
+  {
+    "date": "2024-07-21",
+    "store": "Eastside",
+    "revenue": 3350
+  }
+]

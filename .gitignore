@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.DS_Store
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+echo "test_data/" >> .gitignore
