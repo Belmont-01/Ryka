@@ -19,13 +19,17 @@ def check_password() -> bool:
     st.title("🔒 Ryka")
     st.caption("This dashboard is password protected.")
 
-    password = st.text_input("Enter password", type="password", key="auth_pw")
-    if st.button("Unlock"):
-        if password == st.secrets["APP_PASSWORD"]:
-            st.session_state["authenticated"] = True
-            st.rerun()
-        else:
-            st.error("Incorrect password.")
+    # Using st.form allows the user to press "Enter" to submit
+    with st.form("password_form"):
+        password = st.text_input("Enter password", type="password")
+        submitted = st.form_submit_button("Unlock")
+        
+        if submitted:
+            if password == st.secrets["APP_PASSWORD"]:
+                st.session_state["authenticated"] = True
+                st.rerun()
+            else:
+                st.error("Incorrect password.")
 
     st.stop()
     return False

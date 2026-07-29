@@ -34,7 +34,9 @@ ACCENT_THEMES = {
     "Ryka Violet": {"primary": "#9B5DE5", "hover": "#B47DF2", "shadow": "rgba(155, 93, 229, 0.3)"},
     "Neon Cyan": {"primary": "#00C2D1", "hover": "#33D8E6", "shadow": "rgba(0, 194, 209, 0.3)"},
     "Creator Pink": {"primary": "#F15BB5", "hover": "#F87CC8", "shadow": "rgba(241, 91, 181, 0.3)"},
-    "Matrix Green": {"primary": "#34D399", "hover": "#5DE4AC", "shadow": "rgba(52, 211, 153, 0.3)"}
+    "Matrix Green": {"primary": "#34D399", "hover": "#5DE4AC", "shadow": "rgba(52, 211, 153, 0.3)"},
+    "Solar Amber": {"primary": "#FFC857", "hover": "#FFD57A", "shadow": "rgba(255, 200, 87, 0.3)"},
+    "Royal Blue": {"primary": "#60A5FA", "hover": "#93C5FD", "shadow": "rgba(96, 165, 250, 0.3)"}
 }
 
 def section_label_html(text: str, color: str = "#9B5DE5") -> str:

@@ -50,17 +50,19 @@ query_theme = st.query_params.get("theme", theme_options[0])
 # Validate query param
 current_idx = theme_options.index(query_theme) if query_theme in theme_options else 0
 
+# Callback to update query params smoothly without interrupting the render
+def update_theme_query():
+    st.query_params["theme"] = st.session_state.accent_radio
+
 accent_choice = st.sidebar.radio(
     "Accent Theme",
     options=theme_options,
     index=current_idx,
     label_visibility="collapsed",
-    horizontal=True
+    horizontal=True,
+    key="accent_radio",
+    on_change=update_theme_query
 )
-
-# Update query param if user changes it in the UI
-if accent_choice != query_theme:
-    st.query_params["theme"] = accent_choice
 
 accent_primary = theme.ACCENT_THEMES[accent_choice]["primary"]
 accent_hover = theme.ACCENT_THEMES[accent_choice]["hover"]
